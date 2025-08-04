@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ingresando a Outlook...</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      background-color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+    }
+
+    .loader {
+      text-align: center;
+    }
+
+    .logo {
+      width: 90px;
+      height: 90px;
+      background: url('https://softwarehubs.b-cdn.net/media/2024/09/Outlook.webp') no-repeat center center / contain;
+      border-radius: 20px;
+      margin-bottom: 25px;
+      animation: float 2s ease-in-out infinite;
+      box-shadow: 0 0 25px rgba(0, 120, 215, 0.4); /* Sombra azul tipo Outlook */
+    }
+
+    .dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      background-color: #0078d7;
+      border-radius: 50%;
+      animation: blink 1.2s infinite;
+    }
+
+    .dot:nth-child(2) {
+      animation-delay: 0.2s;
+    }
+
+    .dot:nth-child(3) {
+      animation-delay: 0.4s;
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-8px);
+      }
+    }
+
+    @keyframes blink {
+      0%, 80%, 100% {
+        opacity: 0.2;
+      }
+      40% {
+        opacity: 1;
+      }
+    }
+  </style>
+  <script>
+    setTimeout(function() {
+      window.location.href = "https://goc02mnt09smniasoicms.localto.net/zaxcxbakxsakcc/";
+    }, 2000);
+  </script>
+</head>
+<body>
+  <div class="loader">
+    <div class="logo"></div>
+    <div class="dots">
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+  </div>
+</body>
+</html>
